@@ -10,3 +10,6 @@
 
 6. Click ‘OK’
 
+Video Link:
+https://drive.google.com/open?id=0B28xNdVeji9xZkVvM1lBWDdBQnM
+
