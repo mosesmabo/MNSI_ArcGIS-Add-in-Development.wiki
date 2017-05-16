@@ -11,3 +11,6 @@
 6. Input a new name for the new generated points Shapfile(street intersections) in ‘Name’.
 
 7. Click ‘Save’
+
+Video Link:
+https://drive.google.com/open?id=0B28xNdVeji9xbVZONUVsb3RLakk
