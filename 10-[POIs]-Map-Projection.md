@@ -9,3 +9,6 @@
 5. Define the projected Coordinate for your dataset. (For example, if the study area in Great Melbourne Area, the suggested Coordinates is GDA_1994_MGA_Zone_55. Click the icon in ‘Output Coordinate System’ > Click tab ‘XY Coordinate System’ > Doubleclick ‘Projected Coordinate System’ > Doubleclick ‘National Grids’ > Doubleclick ‘Australia’ > Choose ‘GDA_1994_MGA_Zone_55’ > Click ‘OK’
 
 6. Click ‘OK’
+
+Video Link:
+https://drive.google.com/open?id=0B28xNdVeji9xSWwyZ0IwOXlUbnM
