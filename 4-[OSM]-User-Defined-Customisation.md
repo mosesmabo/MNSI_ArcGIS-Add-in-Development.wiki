@@ -9,3 +9,6 @@
 5. Click ‘SQL Icon’ to call ‘Query Builder’ and  generate SQL “Expression” for selecting features.
 
 6. Click 'OK'
+
+Video Link:
+https://drive.google.com/open?id=0B28xNdVeji9xMExRdnlaZHhZNjA
