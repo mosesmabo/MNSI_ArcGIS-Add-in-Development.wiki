@@ -9,3 +9,6 @@
 5. In the 'Target Feature Dataset', browse to the location of your default geodatabase which is created on ‘Step 2 Local Database Creation’, and then append the name of the new feature dataset that will be created when the model is run.
 
 6. Click ‘OK’
+
+Video Link:
+https://drive.google.com/open?id=0B28xNdVeji9xd1VrVVZjenE2SFE
