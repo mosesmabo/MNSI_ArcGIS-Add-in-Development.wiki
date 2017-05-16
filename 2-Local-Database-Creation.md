@@ -11,3 +11,6 @@
 6. Click 'OK'.
 
 7. A file geodatabase is created in the location you specified.
+
+Video Link:
+https://drive.google.com/open?id=0B28xNdVeji9xcEU1d2VFZVZ2UHM
