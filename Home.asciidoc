@@ -1,3 +1,10 @@
 User Manual For Extracting and Processing Spatial Data by Using ArcGIS Addin 'Intersections'
 Name: Bo Ma
 
+ArcGIS Addin 'INTERSECTIONS' and the analysing process is designed for specific client needs.
+
+It combined ArcMap processing tools on ArcGIS platform.
+
+It is able to download and extract street network informations from OpenStreetMap data set. 
+
+The designed process from 1 to 14 is aiming to detect POIs' locations(Points Of interests) and calculates the destination between each two points.
