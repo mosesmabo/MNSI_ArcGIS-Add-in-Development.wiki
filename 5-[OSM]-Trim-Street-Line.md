@@ -7,3 +7,6 @@
 4. If necessary, input a defined distance value in Dangle Length.
 
 5. Click ‘OK’.
+
+Video Link:
+https://drive.google.com/open?id=0B28xNdVeji9xYnNvLTBsVzFfcGc
