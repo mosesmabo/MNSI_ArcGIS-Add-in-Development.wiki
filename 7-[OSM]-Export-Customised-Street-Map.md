@@ -7,3 +7,6 @@
 4. In the 'Output Folder', browse to the location of your default geodatabase which is created on ‘Step 2 Local Database Creation’.
 
 5. Click ‘OK’
+
+Video Link:
+https://drive.google.com/open?id=0B28xNdVeji9xMTJGcXJZOUdlTXc
