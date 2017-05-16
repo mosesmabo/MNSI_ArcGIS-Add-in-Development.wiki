@@ -5,4 +5,4 @@
 3. Toggling 'INTERSECTIONS' toolbars from the Customize dialog box: Click the Customize menu and click Customize Mode > Click the Toolbars tab > Check INTERSECTIONS toolbar to show it.
 
 Vedio Link:
-https://drive.google.com/file/d/0B28xNdVeji9xaTNpVkgyak1ES2M/view?usp=sharing
+https://drive.google.com/open?id=0B28xNdVeji9xOW1Bck5od2xPaFE
